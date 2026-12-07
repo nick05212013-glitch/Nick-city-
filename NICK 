@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nick City</title>
+<style>
+body{margin:0;background:#111;color:white;font-family:Arial;text-align:center}
+h1{color:#00ff88}
+button{padding:15px 25px;font-size:18px;background:#00ff88;border:none;border-radius:10px}
+</style>
+</head>
+<body>
+<h1>NICK CITY</h1>
+<p>Seja bem-vindo a Nick City!</p>
+<p>Pontos: <span id="pontos">0</span></p>
+<button onclick="ganhar()">Ganhar Ponto</button>
+<script>
+let p=0;
+function ganhar(){p++;document.getElementById('pontos').innerText=p;}
+</script>
+</body>
+</html>
